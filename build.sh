@@ -126,7 +126,7 @@ if [ "$VARIANT" == "KSUN_SUSFS" ]; then
     # SUSFS
     SUSFS_DIR="$WORKDIR/susfs"
     if [ ! -d "$SUSFS_DIR" ]; then
-        git clone --depth=1 -q https://gitlab.com/simonpunk/susfs4ksu -b "$SUSFS_BRANCH" "$SUSFS_DIR"
+        git clone --depth=1 -q https://github.com/zylhdrXP/susfs4ksu -b "$SUSFS_BRANCH" "$SUSFS_DIR"
     fi
 
     SUSFS_PATCHES="${SUSFS_DIR}/kernel_patches"
